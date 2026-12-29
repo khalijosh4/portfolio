@@ -277,11 +277,11 @@ span {
     text-align: center;
     margin: 5rem 0;
 }
-.education {
+.projects {
     padding: 100px 15px;
     background: var(--second-bg-color);
 }
-.education h2{
+.projects h2{
     margin-bottom: 5rem;
 }
 .timeline-items {
